@@ -1,0 +1,13 @@
+{
+  "id": "HiroAutoChallenge",
+  "name": "希罗自动应战",
+  "version": "1.0.1",
+  "author": "jsmbjsm",
+  "description": "二阶堂希罗被「不正确」标记的怪物挡住时自动应战，仅 PVE 合作挑战生效。",
+  "permissions": 3,
+  "sdkVersion": "4.2.4",
+  "platforms": [
+    "windows"
+  ],
+  "dependencies": []
+}

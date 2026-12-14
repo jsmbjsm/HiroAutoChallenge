@@ -1,0 +1,18 @@
+# 编译产物
+bin/
+obj/
+
+# 第三方 / 游戏程序集引用（体积大且受版权约束，用 apcsm refs . 重新拉取）
+refs/
+
+# 本地工具目录（对话记录、截图附件等）
+.reasonix/
+
+# 打包产物与临时目录（分发 zip 走 GitHub Release 资产）
+dist/
+*.zip
+*.user
+
+# IDE
+.vs/
+.idea/

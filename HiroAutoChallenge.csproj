@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <AssemblyName>HiroAutoChallenge</AssemblyName>
+    <RootNamespace>HiroAutoChallenge</RootNamespace>
+    <Version>1.0.1</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- CesiumLoader SDK 与 Roslyn 静态分析器 -->
+    <Reference Include="CesiumLoader.SDK">
+      <HintPath>refs\CesiumLoader.SDK.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Analyzer Include="refs\CesiumLoader.Analyzers.dll" Condition="Exists('refs\CesiumLoader.Analyzers.dll')" />
+
+    <!-- 游戏热更程序集（从游戏 bundle 提取，放在 refs\game\） -->
+    <Reference Include="AstralParty.Runtime" Condition="Exists('refs\game\AstralParty.Runtime.dll')">
+      <HintPath>refs\game\AstralParty.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule" Condition="Exists('refs\game\UnityEngine.CoreModule.dll')">
+      <HintPath>refs\game\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UniTask" Condition="Exists('refs\game\UniTask.dll')">
+      <HintPath>refs\game\UniTask.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Google.Protobuf.Runtime" Condition="Exists('refs\game\Google.Protobuf.Runtime.dll')">
+      <HintPath>refs\game\Google.Protobuf.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="HiroAutoChallenge.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
